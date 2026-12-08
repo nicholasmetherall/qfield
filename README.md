@@ -18,11 +18,10 @@ Missed Nadarivatu twice ... :(
 Need to overcome severity
 
 
-Finally got HDA
-
-Might have to do the defence soon
-  
+Finally got HDA  
 Defence on 4 Nov - Done and dusted!
+
+Work on CNMI work
 
 
 This is cool JAXA!
